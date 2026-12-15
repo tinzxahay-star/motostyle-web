@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MotoStyle — Decal & Stiker Motor Custom | Make Your Ride, Your Style</title>
+<meta name="description" content="MotoStyle Pontianak: jasa desain stiker & decal motor custom, pemasangan rapi, tahan air, tidak merusak cat. Mulai Rp35.000. Konsultasi gratis via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/jpeg" href="assets/logo-motostyle.jpg">
+<link rel="apple-touch-icon" href="assets/logo-motostyle.jpg">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">🔥 PROMO PEMBUKAAN — Konsultasi GRATIS via WhatsApp &nbsp;•&nbsp; Pemasangan Aksesoris Mulai <b>Rp35.000</b> &nbsp;•&nbsp; Pontianak</div>
+
+<!-- NAVBAR -->
+<header class="nav" id="navbar">
+  <a href="#beranda" class="logo">
+    <img class="logo-img" src="assets/logo-motostyle.jpg" alt="Logo MotoStyle asli dari proposal — MS MOTO STYLE hitam emas">
+    <span class="logo-text">MOTO<span>STYLE</span><small>MAKE YOUR RIDE, YOUR STYLE</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#layanan">Layanan & Harga</a>
+    <a href="#cara-order">Cara Order</a><a href="#pembayaran">Pembayaran</a><a href="#tim">Tim Kami</a><a href="#kontak">Kontak</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn cart-btn" onclick="openCart()" aria-label="Keranjang">🛒<span id="cartCount" class="badge-count">0</span></button>
+    <a class="btn btn-gold btn-sm" href="#produk">Pesan Sekarang</a>
+    <button class="icon-btn menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-bg"></div><div class="hero-glow"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <img class="hero-logo" src="assets/logo-motostyle.jpg" alt="Logo resmi MotoStyle — Make Your Ride, Your Style">
+      <span class="eyebrow">🏁 PREMIUM MOTORCYCLE DECALS — PONTIANAK</span>
+      <h1>TAMPIL LEBIH KEREN<br><span class="gold-text italic">dengan MotoStyle!</span></h1>
+      <p class="hero-sub"><b>Ride Better, Look Better!</b> Ubah tampilan motormu jadi makin stylish, sporty & sesuai karaktermu. Desain custom bebas tema, warna & ukuran — bahan vinyl premium anti air, tahan UV, dan <b>tidak merusak cat asli</b>.</p>
+      <div class="hero-cta">
+        <a href="#produk" class="btn btn-gold">🛒 Lihat Katalog & Harga</a>
+        <a href="https://wa.me/6281234567890?text=Halo%20MotoStyle%2C%20saya%20mau%20konsultasi%20gratis%20modifikasi%20motor." target="_blank" class="btn btn-outline">💬 Konsultasi Gratis</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>80+</b><span>Pesanan / Bulan</span></div>
+        <div><b>Rp35rb</b><span>Mulai Pemasangan</span></div>
+        <div><b>4.9★</b><span>Rating Pelanggan</span></div>
+        <div><b>100%</b><span>Tahan Air & UV</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-top"><span class="chip gold">TERLARIS</span><span class="chip">DECAL FULL BODY</span></div>
+      <div class="bike-visual"><span class="bike-emoji">🏍️</span><div class="speed-lines"></div></div>
+      <h3>Decal Full Body Custom</h3>
+      <p>NMAX • Aerox • PCX • ADV • R15 • Ninja • Beat • Vario • dll</p>
+      <div class="price-row"><span class="old-price">Rp250.000</span><span class="price">Rp150.000</span><small>/ decal + pemasangan</small></div>
+      <button class="btn btn-gold w100" onclick="addToCart(2)">+ Tambah ke Keranjang</button>
+      <small class="incl">✓ Desain + Cetak Vinyl + Pemasangan &nbsp;•&nbsp; ✓ Bebas tema & warna</small>
+    </div>
+  </div>
+  <div class="marquee"><div class="marquee-track"><span>MAKE YOUR RIDE, YOUR STYLE ✦ DECAL CUSTOM ✦ STIKER VELG ✦ CUTTING STICKER ✦ LIVERY CUSTOM ✦ PASANG AKSESORIS MULAI Rp35.000 ✦ KONSULTASI GRATIS ✦ </span><span>MAKE YOUR RIDE, YOUR STYLE ✦ DECAL CUSTOM ✦ STIKER VELG ✦ CUTTING STICKER ✦ LIVERY CUSTOM ✦ PASANG AKSESORIS MULAI Rp35.000 ✦ KONSULTASI GRATIS ✦ </span></div></div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">KENAPA MOTOSTYLE?</span><h2>Keunggulan <span class="gold-text">MotoStyle</span></h2><p>Harga ramah pelajar, hasil rapi, aman untuk cat asli motor kesayanganmu.</p></div>
+    <div class="features">
+      <div class="feature"><span>🎨</span><h3>Desain 100% Custom</h3><p>Tema, warna, dan ukuran bebas sesuai permintaan. Racing, minimalist, graphic, full body — semua bisa!</p></div>
+      <div class="feature"><span>💰</span><h3>Harga Terjangkau</h3><p>Ramah kantong pelajar & mahasiswa. Pemasangan aksesoris mulai Rp35.000 aja.</p></div>
+      <div class="feature"><span>💧</span><h3>Tahan Air & UV</h3><p>Bahan vinyl premium: warna tajam, tidak pudar, daya rekat kuat, tidak merusak cat ori.</p></div>
+      <div class="feature"><span>🏍️</span><h3>Semua Jenis Motor</h3><p>Matic, bebek, sampai sport fairing. Presisi tiap panel, pemasangan mudah & rapi.</p></div>
+      <div class="feature"><span>💬</span><h3>Konsultasi Gratis</h3><p>Chat WhatsApp, diskusi konsepmodifikasi sampai cocok — tanpa biaya.</p></div>
+      <div class="feature"><span>⚡</span><h3>Pesan Online, Cepat</h3><p>Konsultasi, order & bayar online. Pemasangan sesuai jadwal yang disepakati.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section class="section dark" id="produk">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">KATALOG MOTOSTYLE</span><h2>Produk & <span class="gold-text">Contoh Decal</span></h2><p>Pilih produk, masukkan ke keranjang, lalu checkout. Harga sudah termasuk keterangan di tiap kartu.</p></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-cat="semua">Semua</button>
+      <button class="filter" data-cat="decal">Decal Full Body</button>
+      <button class="filter" data-cat="desain">Desain Only</button>
+      <button class="filter" data-cat="cutting">Cutting Sticker</button>
+      <button class="filter" data-cat="aksesoris">Pemasangan Aksesoris</button>
+    </div>
+    <div class="search-row"><input id="searchInput" type="search" placeholder="🔍 Cari produk… misal: NMAX, velg, holder HP"><select id="sortSelect"><option value="populer">Paling Laris</option><option value="murah">Harga Terendah</option><option value="mahal">Harga Tertinggi</option><option value="nama">Nama A–Z</option></select></div>
+    <div class="products" id="productGrid"></div>
+    <p class="note">* Harga aksesoris di bawah adalah <b>jasa pemasangan</b>. Harga pembelian aksesoris (holder, spion, lampu) dihitung terpisah sesuai harga beli / bisa bawa sendiri.</p>
+  </div>
+</section>
+
+<!-- LAYANAN & HARGA -->
+<section class="section" id="layanan">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">PRICE LIST RESMI</span><h2>Layanan & <span class="gold-text">Harga</span></h2><p>Sesuai proposal MotoStyle — transparan, tanpa biaya tersembunyi.</p></div>
+    <div class="pricing">
+      <div class="price-card"><span class="chip">PAKET 1</span><h3>Desain Only</h3><p class="pc-desc">Jasa desain / editing stiker & decal motor saja. File siap cetak.</p><div class="pc-price">Rp120.000<small> / decal</small></div><ul><li>✓ Desain custom sesuai tema & warna</li><li>✓ Revisi konsep via WhatsApp</li><li>✓ File digital siap cetak</li><li>— Tidak termasuk cetak & pemasangan</li></ul><button class="btn btn-outline w100" onclick="addToCart(1)">Pesan Paket Ini</button></div>
+      <div class="price-card featured"><span class="chip gold">★ PALING LARIS</span><h3>Desain + Pemasangan</h3><p class="pc-desc">Desain, cetak vinyl premium & pemasangan rapi sampai beres.</p><div class="pc-price">Rp150.000<small> / decal</small></div><ul><li>✓ Semua benefit Desain Only</li><li>✓ Bahan vinyl premium tahan air & UV</li><li>✓ Pemasangan presisi tiap panel</li><li>✓ Tidak merusak cat asli</li></ul><button class="btn btn-gold w100" onclick="addToCart(2)">Pesan Paket Ini</button></div>
+      <div class="price-card"><span class="chip">PAKET 3</span><h3>Pemasangan Aksesoris</h3><p class="pc-desc">Holder HP, spion, lampu & aksesoris lainnya — dikerjakan teknisi kami.</p><div class="pc-price">Mulai Rp35.000<small> / pemasangan</small></div><ul><li>✓ Holder HP, spion, lampu, dll</li><li>✓ Termasuk bahan pendukung*</li><li>✓ Cepat & aman</li><li>— Harga barang aksesoris terpisah</li></ul><button class="btn btn-outline w100" onclick="addToCart(6)">Pesan Paket Ini</button></div>
+      <div class="price-card free"><span class="chip green">GRATIS</span><h3>Konsultasi Modifikasi</h3><p class="pc-desc">Diskusi tema, warna & konsep modifikasi via WhatsApp.</p><div class="pc-price">Rp0<small> / konsultasi</small></div><ul><li>✓ Tema & warna motor</li><li>✓ Konsep livery custom</li><li>✓ Rekomendasi gaya kekinian</li><li>✓ Tanpa kewajiban memesan</li></ul><a class="btn btn-green w100" target="_blank" href="https://wa.me/6281234567890?text=Halo%20MotoStyle%2C%20saya%20mau%20konsultasi%20gratis%20gaya%20modifikasi%20motor%20saya.">Chat WhatsApp</a></div>
+    </div>
+
+    <!-- VISI MISI + JENIS LAYANAN -->
+    <div class="two-col">
+      <div class="info-box"><h3>🎯 Visi & Misi MotoStyle</h3><p><b>Visi:</b> Menjadi penyedia jasa desain, pemasangan stiker, dan modifikasi tampilan motor terdepan yang menjadi pilihan utama para pecinta otomotif.</p><ol><li>Menyediakan desain berkualitas tinggi dengan variasi modern & kekinian.</li><li>Solusi modifikasi terjangkau, aman, mudah dijangkau semua kalangan.</li><li>Pelayanan responsif, ramah & profesional via konsultasi modifikasi.</li><li>Terus berinovasi mengikuti tren modifikasi roda dua.</li></ol></div>
+      <div class="info-box"><h3>🏍️ Jenis Layanan Kami</h3><ul class="checklist"><li>Custom Decal Full Body</li><li>Cutting Sticker Aksen</li><li>Stiker Velg & Visor</li><li>Desain Livery & Tema Motor Custom</li><li>Pemasangan Stiker, Decal & Aksesoris Motor</li><li>Konsultasi Gaya Modifikasi (Gratis)</li></ul><div class="motor-tags"><span>NMAX</span><span>Aerox</span><span>PCX</span><span>ADV</span><span>R15</span><span>Ninja</span><span>Beat</span><span>Vario</span><span>Scoopy</span><span>Supra / dll</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA ORDER -->
+<section class="section dark" id="cara-order">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">GAMPANG BANGET</span><h2>Cara <span class="gold-text">Pemesanan</span></h2></div>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>Lihat Katalog</h3><p>Cek portofolio & produk di website ini, Instagram / TikTok <b>@motostyle.id</b>.</p></div>
+      <div class="step"><span>2</span><h3>Konsultasi via WA</h3><p>Chat <b>0812-3456-7890</b> — sampaikan motor, tema, warna & ukuran yang diinginkan. Gratis!</p></div>
+      <div class="step"><span>3</span><h3>Order & Bayar Online</h3><p>Masukkan ke keranjang → checkout → bayar via QRIS / Transfer / E-Wallet / COD.</p></div>
+      <div class="step"><span>4</span><h3>Pengerjaan & Pemasangan</h3><p>Desain diproses, lalu pemasangan dilakukan sesuai jadwal yang disepakati. Beres, motor makin keren!</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PEMBAYARAN -->
+<section class="section" id="pembayaran">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">AMAN & FLEKSIBEL</span><h2>Sistem <span class="gold-text">Pembayaran</span></h2><p>Bayar online sebelum pengerjaan, atau DP dulu — sisanya saat pemasangan. Semua metode di bawah diterima.</p></div>
+    <div class="pay-grid">
+      <div class="pay-card"><span>📱</span><h3>QRIS</h3><p>Semua e-wallet & m-banking. Scan langsung dari HP, terkonfirmasi otomatis.</p><b class="pay-tag">TERCEPAT</b></div>
+      <div class="pay-card"><span>🏦</span><h3>Transfer Bank</h3><p>BCA • BRI • Mandiri • BNI<br><small>Nomor rekening dikirim admin via WhatsApp setelah checkout.</small></p><b class="pay-tag">DP / LUNAS</b></div>
+      <div class="pay-card"><span>💳</span><h3>E-Wallet</h3><p>DANA • OVO • GoPay • ShopeePay<br><small>Cocok buat pelajar — tanpa rekening bank.</small></p><b class="pay-tag">POPULER</b></div>
+      <div class="pay-card"><span>💵</span><h3>COD / Bayar di Tempat</h3><p>DP via online untuk booking jadwal, pelunasan tunai saat pemasangan di workshop.</p><b class="pay-tag">FLEKSIBEL</b></div>
+    </div>
+    <div class="pay-steps">
+      <div><b>1</b><p>Checkout di website → pesanan terkirim ke WhatsApp admin</p></div><span>→</span>
+      <div><b>2</b><p>Admin kirim instruksi bayar (QRIS / VA / nomor e-wallet) + total final</p></div><span>→</span>
+      <div><b>3</b><p>Kirim bukti bayar ke WA → pesanan diproses & jadwal dikunci 🔒</p></div>
+    </div>
+    <div class="alert">ℹ️ <b>Info:</b> Untuk paket Desain + Pemasangan & Aksesoris, pemasangan dilakukan sesuai jadwal yang disepakati dengan pelanggan (tidak ada biaya sewa tempat — pemesanan 100% online).</div>
+  </div>
+</section>
+
+<!-- TESTIMONI + TIM -->
+<section class="section dark" id="tim">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">KATA MEREKA</span><h2>Testimoni <span class="gold-text">Pelanggan</span></h2></div>
+    <div class="testis">
+      <div class="testi"><p>⭐⭐⭐⭐⭐</p><p>“Decal NMAX full body hasilnya rapi banget, warnanya tajam dan gak pudar. Harganya bersahabat buat mahasiswa!”</p><b>— Pelanggan NMAX, Pontianak</b></div>
+      <div class="testi"><p>⭐⭐⭐⭐⭐</p><p>“Konsultasi gratisnya enak, dibantu cari tema sesuai karakter. Pemasangan holder HP & lampu cepat dan aman.”</p><b>— Mahasiswa, Pontianak</b></div>
+      <div class="testi"><p>⭐⭐⭐⭐⭐</p><p>“Cat asli gak rusak sama sekali setelah decal dilepas. Recommended buat komunitas motor!”</p><b>— Komunitas Motor</b></div>
+    </div>
+
+    <div class="section-head" style="margin-top:56px"><span class="eyebrow">ORGANIZATIONAL STRUCTURE</span><h2>Tim <span class="gold-text">MotoStyle</span></h2></div>
+    <div class="team">
+      <div class="member"><div class="avatar">CA</div><h3>Cristhianus A. R. Rahalus</h3><span class="role">Direktur Utama</span><p>Memimpin, keputusan strategis & kemitraan supplier.</p></div>
+      <div class="member"><div class="avatar">AN</div><h3>Afif Nawwarul Huda</h3><span class="role">Creative Manager</span><p>Konsep desain decal & konten Instagram/TikTok.</p></div>
+      <div class="member"><div class="avatar">RF</div><h3>Raqil Fill Rizkye</h3><span class="role">Production Manager</span><p>Jadwal, kualitas bahan & hasil pemasangan.</p></div>
+      <div class="member"><div class="avatar">FP</div><h3>Fajar Putra Ramadhan</h3><span class="role">Business & Admin Manager</span><p>Pemesanan, pembayaran & administrasi usaha.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK / FOOTER -->
+<footer id="kontak">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo footer-logo"><img class="logo-img" src="assets/logo-motostyle.jpg" alt="Logo MotoStyle asli dari proposal — MS MOTO STYLE hitam emas"><span class="logo-text">MOTO<span>STYLE</span><small>MAKE YOUR RIDE, YOUR STYLE</small></span></div>
+      <p>Jasa desain stiker & decal motor custom, pemasangan aksesoris motor dengan harga bersahabat dan kualitas terbaik — untuk pelajar, mahasiswa, UMKM & komunitas.</p>
+      <img class="sticker-logo" src="assets/logo-stiker-motostyle.jpg" alt="Logo stiker MotoStyle Customs Performance Tuning dari proposal">
+      <div class="socials"><a target="_blank" href="https://wa.me/6281234567890">💬 WhatsApp</a><a target="_blank" href="https://instagram.com/motostyle.id">📸 @motostyle.id</a><a target="_blank" href="https://tiktok.com/@motostyle.id">🎵 TikTok</a></div>
+    </div>
+    <div><h4>Kontak & Lokasi</h4><ul><li>📍 Jl. Adi Sucipto (depan Rumah Sakit Tk. II Kartika Husada), Pontianak</li><li>📞 WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">0812-3456-7890</a></li><li>📸 Instagram: @motostyle.id</li><li>🎵 TikTok: @motostyle.id</li><li>✉️ motostyle@gmail.com</li></ul></div>
+    <div><h4>Menu</h4><ul><li><a href="#produk">Katalog Produk</a></li><li><a href="#layanan">Layanan & Harga</a></li><li><a href="#pembayaran">Sistem Pembayaran</a></li><li><a href="#cara-order">Cara Order</a></li></ul></div>
+    <div><h4>Jam Operasional</h4><ul><li>Senin – Sabtu: 08.00 – 20.00 WIB</li><li>Minggu: 09.00 – 17.00 WIB</li><li>Konsultasi WA: Setiap hari</li></ul><a class="btn btn-gold btn-sm" target="_blank" href="https://wa.me/6281234567890?text=Halo%20MotoStyle!">💬 Chat Sekarang</a></div>
+  </div>
+  <div class="footer-bottom">© 2026 MotoStyle — Make Your Ride, Your Style • Dibuat dari proposal bisnis ETR Kelompok 3 • Pontianak</div>
+</footer>
+
+<a class="wa-float" target="_blank" href="https://wa.me/6281234567890?text=Halo%20MotoStyle%2C%20saya%20mau%20konsultasi%20gratis.">💬</a>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head"><h3>🛒 Keranjang Kamu</h3><button onclick="closeAll()">✕</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-foot">
+    <div class="total-row"><span>Subtotal</span><b id="cartSubtotal">Rp0</b></div>
+    <small>*Ongkir/pengiriman file & jadwal pemasangan dikonfirmasi admin via WhatsApp.</small>
+    <button class="btn btn-gold w100" onclick="openCheckout()">Checkout & Bayar →</button>
+    <button class="btn btn-outline w100" onclick="closeAll()">Lanjut Belanja</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal">
+  <div class="modal-box">
+    <div class="drawer-head"><h3>🧾 Checkout & Pembayaran</h3><button onclick="closeAll()">✕</button></div>
+    <form id="checkoutForm">
+      <label>Nama Lengkap *<input required id="fNama" placeholder="Nama kamu"></label>
+      <div class="form-row">
+        <label>No. WhatsApp *<input required id="fWa" placeholder="08xxxxxxxxxx" type="tel"></label>
+        <label>Jenis Motor<input id="fMotor" placeholder="cth: NMAX 2022"></label>
+      </div>
+      <div class="form-row">
+        <label>Tema / Warna Decal<input id="fTema" placeholder="cth: Racing hitam-emas"></label>
+        <label>Tanggal Pemasangan<input id="fTanggal" type="date"></label>
+      </div>
+      <label>Catatan untuk Admin<textarea id="fCatatan" rows="2" placeholder="Ukuran, tulisan/nama, referensi desain…"></textarea></label>
+      <label>Metode Pembayaran *</label>
+      <div class="pay-options" id="payOptions">
+        <label class="pay-opt"><input type="radio" name="pay" value="QRIS" checked><span>📱<b>QRIS</b><small>Semua e-wallet / m-banking</small></span></label>
+        <label class="pay-opt"><input type="radio" name="pay" value="Transfer Bank (BCA/BRI/Mandiri/BNI)"><span>🏦<b>Transfer Bank</b><small>BCA • BRI • Mandiri • BNI</small></span></label>
+        <label class="pay-opt"><input type="radio" name="pay" value="E-Wallet (DANA/OVO/GoPay/ShopeePay)"><span>💳<b>E-Wallet</b><small>DANA • OVO • GoPay • ShopeePay</small></span></label>
+        <label class="pay-opt"><input type="radio" name="pay" value="DP Online + Pelunasan COD saat Pemasangan"><span>💵<b>DP + COD</b><small>DP online, lunas di tempat</small></span></label>
+      </div>
+      <div class="summary" id="checkoutSummary"></div>
+      <button class="btn btn-green w100" type="submit">✅ Kirim Pesanan via WhatsApp & Bayar</button>
+      <small class="center">Setelah klik, kamu diarahkan ke WhatsApp admin untuk konfirmasi & instruksi pembayaran.</small>
+    </form>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal" id="successModal"><div class="modal-box small-box">
+  <div class="success-icon">✅</div><h3>Pesanan Dibuat!</h3><p id="successText"></p>
+  <div class="summary" id="successSummary"></div>
+  <a class="btn btn-green w100" id="waSuccessBtn" target="_blank" href="#">💬 Kirim ke WhatsApp Admin</a>
+  <button class="btn btn-outline w100" onclick="closeAll()">Tutup</button>
+</div></div>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal" id="detailModal"><div class="modal-box">
+  <div class="drawer-head"><h3 id="dTitle">Detail</h3><button onclick="closeAll()">✕</button></div>
+  <div id="dBody"></div>
+</div></div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
